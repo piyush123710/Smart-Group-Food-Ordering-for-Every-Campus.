@@ -1,0 +1,6 @@
+{
+  "name": "CampusBite AI",
+  "description": "AI-powered campus group food ordering, shared cart bill splitting, and Swiggy MCP discovery platform for college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

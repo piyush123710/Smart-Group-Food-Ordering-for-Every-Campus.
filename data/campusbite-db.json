@@ -1,0 +1,2279 @@
+{
+  "seedVersion": 3,
+  "users": [
+    {
+      "id": "stu-piyush",
+      "name": "Piyush Kumar",
+      "email": "piyush@gec.edu.in",
+      "role": "student",
+      "hostelBlock": "Hostel Block A · Room 204",
+      "phone": "9876543210",
+      "dietaryPref": "Non-Veg",
+      "defaultBudget": 140,
+      "passwordHash": null,
+      "isDemoPersona": true
+    },
+    {
+      "id": "prt-nizam",
+      "name": "Nizam Handi Manager",
+      "email": "partner@nizamhandi.in",
+      "role": "partner",
+      "partnerRestaurantId": "rest-biryani-craft",
+      "hostelBlock": "Infocity Road Kitchen",
+      "phone": "9861011223",
+      "dietaryPref": "Any",
+      "defaultBudget": 200,
+      "passwordHash": null,
+      "isDemoPersona": true
+    },
+    {
+      "id": "adm-campus",
+      "name": "Campus Operations Admin",
+      "email": "admin@campusbite.in",
+      "role": "admin",
+      "hostelBlock": "GEC Campus Ops Desk",
+      "phone": "9861099887",
+      "dietaryPref": "Any",
+      "defaultBudget": 200,
+      "passwordHash": null,
+      "isDemoPersona": true
+    },
+    {
+      "id": "stu-ananya",
+      "name": "Ananya Mishra",
+      "email": "ananya@gec.edu.in",
+      "role": "student",
+      "hostelBlock": "Girls Hostel 2 · Room 118",
+      "phone": "9876543211",
+      "dietaryPref": "Veg",
+      "defaultBudget": 120,
+      "passwordHash": null,
+      "isDemoPersona": true
+    },
+    {
+      "id": "stu-rohan",
+      "name": "Rohan Das",
+      "email": "rohan@gec.edu.in",
+      "role": "student",
+      "hostelBlock": "Hostel Block A · Room 209",
+      "phone": "9876543212",
+      "dietaryPref": "Any",
+      "defaultBudget": 150,
+      "passwordHash": null,
+      "isDemoPersona": true
+    },
+    {
+      "id": "stu-sneha",
+      "name": "Sneha Panda",
+      "email": "sneha@gec.edu.in",
+      "role": "student",
+      "hostelBlock": "Hostel Block B · Room 312",
+      "phone": "9876543213",
+      "dietaryPref": "Eggetarian",
+      "defaultBudget": 110,
+      "passwordHash": null,
+      "isDemoPersona": true
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "rest-biryani-craft",
+      "name": "Nizam Handi Biryani House",
+      "cuisines": [
+        "Biryani",
+        "Mughlai",
+        "Kebabs"
+      ],
+      "rating": 4.5,
+      "deliveryMins": 24,
+      "distanceKm": 1.8,
+      "avgCostForOne": 130,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "11:45 PM",
+      "imageUrl": "/src/assets/images/rest_biryani_house_1796627171458.jpg",
+      "locality": "Infocity Road, Bhubaneswar",
+      "offerBanner": "Flat ₹60 off above ₹299 with CAMPUS60",
+      "menu": [
+        {
+          "id": "bh-1",
+          "restaurantId": "rest-biryani-craft",
+          "name": "Student Mini Chicken Dum Biryani",
+          "description": "Saffron basmati rice layered with spiced chicken, served with raita.",
+          "category": "Biryani Bowls",
+          "price": 119,
+          "isVeg": false,
+          "isBestseller": true,
+          "prepMins": 15,
+          "calories": 560,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "bh-2",
+          "restaurantId": "rest-biryani-craft",
+          "name": "Subz Paneer Dum Biryani",
+          "description": "Chargrilled paneer cubes and aromatic vegetables slow-cooked in dum.",
+          "category": "Biryani Bowls",
+          "price": 109,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 14,
+          "calories": 490,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "bh-3",
+          "restaurantId": "rest-biryani-craft",
+          "name": "Double Egg Masala Biryani",
+          "description": "Two roasted masala eggs over fragrant Hyderabadi rice and salan.",
+          "category": "Biryani Bowls",
+          "price": 99,
+          "isVeg": false,
+          "prepMins": 12,
+          "calories": 510,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "bh-4",
+          "restaurantId": "rest-biryani-craft",
+          "name": "Tandoori Chicken Roll & Mint Dip",
+          "description": "Flaky paratha wrapped with smoky shredded chicken and pickled onions.",
+          "category": "Quick Combos",
+          "price": 89,
+          "isVeg": false,
+          "prepMins": 10,
+          "calories": 390,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "bh-5",
+          "restaurantId": "rest-biryani-craft",
+          "name": "Paneer Tikka Rumali Wrap",
+          "description": "Soft rumali roti filled with spicy malai paneer tikka.",
+          "category": "Quick Combos",
+          "price": 85,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 10,
+          "calories": 370,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "bh-6",
+          "restaurantId": "rest-biryani-craft",
+          "name": "Gulab Jamun & Masala Chaas",
+          "description": "Two warm khoya jamuns paired with chilled spiced buttermilk.",
+          "category": "Desserts & Drinks",
+          "price": 59,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 5,
+          "calories": 280,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 14
+    },
+    {
+      "id": "rest-campus-grill",
+      "name": "Hostel Smash Burger & Grill",
+      "cuisines": [
+        "Burgers",
+        "American",
+        "Sandwiches"
+      ],
+      "rating": 4.4,
+      "deliveryMins": 19,
+      "distanceKm": 1.2,
+      "avgCostForOne": 115,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "12:30 AM",
+      "imageUrl": "/src/assets/images/rest_campus_burger_1796627172224.jpg",
+      "locality": "Patia Square, Bhubaneswar",
+      "offerBanner": "Free campus gate delivery above ₹249",
+      "menu": [
+        {
+          "id": "cg-1",
+          "restaurantId": "rest-campus-grill",
+          "name": "Classic Crispy Chicken Smash Burger",
+          "description": "Juicy seared chicken patty, cheddar slice, house chipotle sauce in brioche.",
+          "category": "Burgers",
+          "price": 105,
+          "isVeg": false,
+          "isBestseller": true,
+          "prepMins": 12,
+          "calories": 480,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cg-2",
+          "restaurantId": "rest-campus-grill",
+          "name": "Herb Aloo & Cheese Melt Burger",
+          "description": "Crispy spiced potato-corn patty with double melted cheddar and pickles.",
+          "category": "Burgers",
+          "price": 89,
+          "isVeg": true,
+          "isBestseller": true,
+          "prepMins": 10,
+          "calories": 420,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cg-3",
+          "restaurantId": "rest-campus-grill",
+          "name": "Peri-Peri Paneer Club Sandwich",
+          "description": "Triple-layered grilled multigrain toast with peri-peri paneer and slaw.",
+          "category": "Sandwiches",
+          "price": 95,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 10,
+          "calories": 410,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cg-4",
+          "restaurantId": "rest-campus-grill",
+          "name": "Double Cheddar Egg & Chicken Melt",
+          "description": "High-protein grilled chicken and fried egg sandwich with garlic aioli.",
+          "category": "Sandwiches",
+          "price": 125,
+          "isVeg": false,
+          "prepMins": 12,
+          "calories": 540,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cg-5",
+          "restaurantId": "rest-campus-grill",
+          "name": "Loaded Masala Fries Box",
+          "description": "Crisp skin-on fries dusted with peri-peri spice and cheese drizzle.",
+          "category": "Sides & Drinks",
+          "price": 75,
+          "isVeg": true,
+          "prepMins": 8,
+          "calories": 360,
+          "isJainFriendly": true,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cg-6",
+          "restaurantId": "rest-campus-grill",
+          "name": "Hazelnut Cold Coffee (350ml)",
+          "description": "Chilled espresso blend with roasted hazelnut syrup and milk.",
+          "category": "Sides & Drinks",
+          "price": 69,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 5,
+          "calories": 210,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy",
+            "Nuts"
+          ],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 11
+    },
+    {
+      "id": "rest-woodfire-slice",
+      "name": "OvenCraft Campus Pizzeria",
+      "cuisines": [
+        "Pizza",
+        "Italian",
+        "Garlic Bread"
+      ],
+      "rating": 4.6,
+      "deliveryMins": 26,
+      "distanceKm": 2.1,
+      "avgCostForOne": 145,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "11:30 PM",
+      "imageUrl": "/src/assets/images/rest_woodfire_pizza_1796627173344.jpg",
+      "locality": "KIIT Road, Bhubaneswar",
+      "offerBanner": "20% off group orders above ₹350 with HOSTELPARTY",
+      "menu": [
+        {
+          "id": "oc-1",
+          "restaurantId": "rest-woodfire-slice",
+          "name": "Personal Woodfire Margherita (7\")",
+          "description": "Hand-stretched sourdough crust with San Marzano sauce, mozzarella, basil.",
+          "category": "Personal Pizzas",
+          "price": 119,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 14,
+          "calories": 470,
+          "spiceLevel": "Mild",
+          "allergens": [],
+          "isAvailable": true
+        },
+        {
+          "id": "oc-2",
+          "restaurantId": "rest-woodfire-slice",
+          "name": "Peri-Peri Paneer Personal Pizza (7\")",
+          "description": "Charred peri-peri paneer cubes, red onion, jalapenos, and mozzarella.",
+          "category": "Personal Pizzas",
+          "price": 139,
+          "isVeg": true,
+          "isBestseller": true,
+          "prepMins": 15,
+          "calories": 530,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "oc-3",
+          "restaurantId": "rest-woodfire-slice",
+          "name": "Smoked BBQ Chicken Pizza (7\")",
+          "description": "Barbecue pulled chicken, caramelized onions, and aged mozzarella.",
+          "category": "Personal Pizzas",
+          "price": 149,
+          "isVeg": false,
+          "prepMins": 15,
+          "calories": 560,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "oc-4",
+          "restaurantId": "rest-woodfire-slice",
+          "name": "Cheesy Garlic Breadsticks (4 pcs)",
+          "description": "Herb-butter baked dough sticks with spicy marinara dip.",
+          "category": "Sides",
+          "price": 89,
+          "isVeg": true,
+          "prepMins": 10,
+          "calories": 380,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "oc-5",
+          "restaurantId": "rest-woodfire-slice",
+          "name": "Arrabbiata Penne Bowl",
+          "description": "Spicy garlic tomato penne tossed with olives and parmesan.",
+          "category": "Pasta",
+          "price": 129,
+          "isVeg": true,
+          "prepMins": 14,
+          "calories": 490,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 16
+    },
+    {
+      "id": "rest-kathi-bowls",
+      "name": "Campus Bowl & Kathi Co.",
+      "cuisines": [
+        "Rolls",
+        "Healthy Bowls",
+        "North Indian"
+      ],
+      "rating": 4.3,
+      "deliveryMins": 21,
+      "distanceKm": 1.4,
+      "avgCostForOne": 110,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "11:00 PM",
+      "imageUrl": "/src/assets/images/rest_rolls_bowls_1796627173227.jpg",
+      "locality": "GEC Hostel Link Road",
+      "offerBanner": "Best value under ₹120 per student",
+      "menu": [
+        {
+          "id": "kb-1",
+          "restaurantId": "rest-kathi-bowls",
+          "name": "Kolkata Double Egg Chicken Kathi Roll",
+          "description": "Crispy laccha paratha layered with egg and spiced bhuna chicken.",
+          "category": "Kathi Rolls",
+          "price": 109,
+          "isVeg": false,
+          "isBestseller": true,
+          "prepMins": 10,
+          "calories": 490,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten",
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "kb-2",
+          "restaurantId": "rest-kathi-bowls",
+          "name": "Achari Paneer & Soya Kathi Roll",
+          "description": "Tangy pickled paneer and high-protein soya chunks in warm paratha.",
+          "category": "Kathi Rolls",
+          "price": 95,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 10,
+          "calories": 430,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten",
+            "Soy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "kb-3",
+          "restaurantId": "rest-kathi-bowls",
+          "name": "Tandoori Paneer Protein Rice Bowl",
+          "description": "42g protein bowl with grilled paneer, jeera rice, mint chutney, salad.",
+          "category": "Rice Bowls",
+          "price": 129,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 13,
+          "calories": 540,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "kb-4",
+          "restaurantId": "rest-kathi-bowls",
+          "name": "Butter Chicken & Mini Naan Bowl",
+          "description": "Creamy tomato chicken makhani served over fragrant pulao rice.",
+          "category": "Rice Bowls",
+          "price": 135,
+          "isVeg": false,
+          "prepMins": 13,
+          "calories": 590,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "kb-5",
+          "restaurantId": "rest-kathi-bowls",
+          "name": "Homestyle Rajma Chawal Box",
+          "description": "Slow-simmered Punjabi rajma with steamed basmati rice and kachumber.",
+          "category": "Rice Bowls",
+          "price": 89,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 9,
+          "calories": 440,
+          "spiceLevel": "Medium",
+          "allergens": [],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 13
+    },
+    {
+      "id": "rest-wok-express",
+      "name": "Wok & Momo Hostel Express",
+      "cuisines": [
+        "Chinese",
+        "Momos",
+        "Noodles"
+      ],
+      "rating": 4.4,
+      "deliveryMins": 18,
+      "distanceKm": 0.9,
+      "avgCostForOne": 105,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "12:00 AM",
+      "imageUrl": "",
+      "locality": "Patia College Square",
+      "offerBanner": "Steamed Momos & Fried Rice combos from ₹79",
+      "menu": [
+        {
+          "id": "wm-1",
+          "restaurantId": "rest-wok-express",
+          "name": "Darjeeling Chicken Steamed Momos (8 pcs)",
+          "description": "Juicy minced chicken momos served with fiery red garlic chutney.",
+          "category": "Momos",
+          "price": 89,
+          "isVeg": false,
+          "isBestseller": true,
+          "prepMins": 10,
+          "calories": 360,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "wm-2",
+          "restaurantId": "rest-wok-express",
+          "name": "Kurkure Paneer Schezwan Momos (6 pcs)",
+          "description": "Crispy panko-crusted paneer momos tossed with Schezwan mayo.",
+          "category": "Momos",
+          "price": 99,
+          "isVeg": true,
+          "isBestseller": true,
+          "prepMins": 12,
+          "calories": 410,
+          "isJainFriendly": true,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy",
+            "Gluten",
+            "Soy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "wm-3",
+          "restaurantId": "rest-wok-express",
+          "name": "Veg Hakka Noodles & Manchurian Box",
+          "description": "Wok-tossed street-style noodles paired with 4 veg Manchurian balls.",
+          "category": "Wok Combos",
+          "price": 115,
+          "isVeg": true,
+          "prepMins": 13,
+          "calories": 520,
+          "isJainFriendly": true,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Gluten",
+            "Soy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "wm-4",
+          "restaurantId": "rest-wok-express",
+          "name": "Chilli Chicken & Burnt Garlic Rice",
+          "description": "Crispy boneless chilli chicken over aromatic burnt garlic fried rice.",
+          "category": "Wok Combos",
+          "price": 139,
+          "isVeg": false,
+          "prepMins": 14,
+          "calories": 580,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [],
+          "isAvailable": true
+        },
+        {
+          "id": "wm-5",
+          "restaurantId": "rest-wok-express",
+          "name": "Double Egg Schezwan Fried Rice",
+          "description": "Smoky wok-fried rice with scrambled eggs and spring onions.",
+          "category": "Wok Combos",
+          "price": 95,
+          "isVeg": false,
+          "prepMins": 10,
+          "calories": 460,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Soy",
+            "Egg"
+          ],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 11
+    },
+    {
+      "id": "rest-udupi-tiffin",
+      "name": "Udupi Campus Tiffin & Dosa",
+      "cuisines": [
+        "South Indian",
+        "Dosa",
+        "Breakfast"
+      ],
+      "rating": 4.5,
+      "deliveryMins": 16,
+      "distanceKm": 1.1,
+      "avgCostForOne": 85,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "10:30 PM",
+      "imageUrl": "",
+      "locality": "Chandrasekharpur Main Road",
+      "offerBanner": "Pocket-friendly meals under ₹100 all day",
+      "menu": [
+        {
+          "id": "ut-1",
+          "restaurantId": "rest-udupi-tiffin",
+          "name": "Ghee Podi Masala Dosa",
+          "description": "Crisp fermented crepe roasted in pure ghee with spicy gun powder & potato.",
+          "category": "Dosas",
+          "price": 89,
+          "isVeg": true,
+          "isBestseller": true,
+          "prepMins": 9,
+          "calories": 390,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "ut-2",
+          "restaurantId": "rest-udupi-tiffin",
+          "name": "Mysore Cheese Paneer Dosa",
+          "description": "Red garlic chutney spread dosa stuffed with grated paneer and cheddar.",
+          "category": "Dosas",
+          "price": 109,
+          "isVeg": true,
+          "prepMins": 11,
+          "calories": 460,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "ut-3",
+          "restaurantId": "rest-udupi-tiffin",
+          "name": "3 Idli & 2 Medu Vada Sambar Box",
+          "description": "Fluffy steamed idlis and crispy lentil vadas with coconut chutney.",
+          "category": "Tiffin Boxes",
+          "price": 75,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 7,
+          "calories": 350,
+          "spiceLevel": "Mild",
+          "allergens": [],
+          "isAvailable": true
+        },
+        {
+          "id": "ut-4",
+          "restaurantId": "rest-udupi-tiffin",
+          "name": "Onion Tomato Uttapam Duo",
+          "description": "Two thick rice-lentil pancakes topped with caramelized onions & chillies.",
+          "category": "Tiffin Boxes",
+          "price": 85,
+          "isVeg": true,
+          "prepMins": 10,
+          "calories": 370,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [],
+          "isAvailable": true
+        },
+        {
+          "id": "ut-5",
+          "restaurantId": "rest-udupi-tiffin",
+          "name": "South Indian Filter Coffee Flask (2 Cups)",
+          "description": "Freshly brewed Kumbakonam degree decoction with frothy milk.",
+          "category": "Beverages",
+          "price": 65,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 5,
+          "calories": 140,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 10
+    },
+    {
+      "id": "rest-dhaba-thali",
+      "name": "Hostel Mess & Punjabi Thali",
+      "cuisines": [
+        "Thalis",
+        "North Indian",
+        "Paratha"
+      ],
+      "rating": 4.2,
+      "deliveryMins": 25,
+      "distanceKm": 2,
+      "avgCostForOne": 125,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "11:00 PM",
+      "imageUrl": "",
+      "locality": "Sailashree Vihar, Bhubaneswar",
+      "offerBanner": "Full student thalis + extra rotis at ₹119",
+      "menu": [
+        {
+          "id": "dt-1",
+          "restaurantId": "rest-dhaba-thali",
+          "name": "Student Economy Veg Thali",
+          "description": "Paneer butter masala, dal tadka, jeera rice, 3 butter rotis, salad.",
+          "category": "Thalis",
+          "price": 119,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 14,
+          "calories": 640,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "dt-2",
+          "restaurantId": "rest-dhaba-thali",
+          "name": "Hostel Special Chicken Curry Thali",
+          "description": "Home-style chicken curry, dal fry, steamed rice, 3 phulkas, pickle.",
+          "category": "Thalis",
+          "price": 145,
+          "isVeg": false,
+          "isBestseller": true,
+          "prepMins": 15,
+          "calories": 710,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [],
+          "isAvailable": true
+        },
+        {
+          "id": "dt-3",
+          "restaurantId": "rest-dhaba-thali",
+          "name": "2 Aloo Pyaaz Stuffed Parathas & Curd",
+          "description": "Tandoor-baked crisp stuffed parathas with Amul butter and raita.",
+          "category": "Parathas",
+          "price": 95,
+          "isVeg": true,
+          "prepMins": 11,
+          "calories": 520,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "dt-4",
+          "restaurantId": "rest-dhaba-thali",
+          "name": "Egg Bhurji & 4 Tawa Roti Combo",
+          "description": "Spiced 3-egg bhurji cooked with tomatoes and green chillies.",
+          "category": "Quick Combos",
+          "price": 105,
+          "isVeg": false,
+          "prepMins": 10,
+          "calories": 480,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "dt-5",
+          "restaurantId": "rest-dhaba-thali",
+          "name": "Chole Bhature Plate (2 pcs)",
+          "description": "Fluffy golden bhature with Amritsari pindi chole and pickled onions.",
+          "category": "Quick Combos",
+          "price": 99,
+          "isVeg": true,
+          "prepMins": 10,
+          "calories": 590,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 15
+    },
+    {
+      "id": "rest-chai-night",
+      "name": "Midnight Chai & Maggie Canteen",
+      "cuisines": [
+        "Beverages",
+        "Late-Night",
+        "Snacks"
+      ],
+      "rating": 4.6,
+      "deliveryMins": 14,
+      "distanceKm": 0.6,
+      "avgCostForOne": 75,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "03:00 AM",
+      "imageUrl": "",
+      "locality": "Outside GEC Main Gate",
+      "offerBanner": "Open until 3:00 AM for exam & coding nights",
+      "menu": [
+        {
+          "id": "cn-1",
+          "restaurantId": "rest-chai-night",
+          "name": "Cheese Corn Masala Maggi Bowl",
+          "description": "Double-pack masala Maggi loaded with sweet corn and melted cheddar.",
+          "category": "Night Fuel",
+          "price": 79,
+          "isVeg": true,
+          "isBestseller": true,
+          "prepMins": 8,
+          "calories": 380,
+          "isJainFriendly": true,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cn-2",
+          "restaurantId": "rest-chai-night",
+          "name": "Egg Bhurji Tadka Maggi",
+          "description": "Spicy street-style Maggi tossed with scrambled egg and butter.",
+          "category": "Night Fuel",
+          "price": 89,
+          "isVeg": false,
+          "prepMins": 8,
+          "calories": 420,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Dairy",
+            "Gluten",
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cn-3",
+          "restaurantId": "rest-chai-night",
+          "name": "Bun Maska & Adrak Chai Flask (2 Cups)",
+          "description": "Toasted sweet milk bun slathered in butter with hot ginger chai.",
+          "category": "Night Fuel",
+          "price": 69,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 6,
+          "calories": 290,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cn-4",
+          "restaurantId": "rest-chai-night",
+          "name": "Bombay Grill Cheese Toastie",
+          "description": "Green chutney, capsicum, onion, and spiced potato grilled crisp.",
+          "category": "Snacks",
+          "price": 75,
+          "isVeg": true,
+          "prepMins": 7,
+          "calories": 320,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "cn-5",
+          "restaurantId": "rest-chai-night",
+          "name": "Belgian Chocolate Thick Shake (350ml)",
+          "description": "Creamy dark chocolate ice cream blended thick in a sealed bottle.",
+          "category": "Beverages",
+          "price": 99,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 5,
+          "calories": 340,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 8
+    },
+    {
+      "id": "rest-fit-macros",
+      "name": "Hostel Fit Macros & Wraps",
+      "cuisines": [
+        "Healthy Bowls",
+        "Salads",
+        "High Protein"
+      ],
+      "rating": 4.5,
+      "deliveryMins": 22,
+      "distanceKm": 1.7,
+      "avgCostForOne": 140,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "11:00 PM",
+      "imageUrl": "",
+      "locality": "DLF Cybercity Road, Patia",
+      "offerBanner": "Macro-counted student bowls from ₹119",
+      "menu": [
+        {
+          "id": "fm-1",
+          "restaurantId": "rest-fit-macros",
+          "name": "Peri-Peri Chicken Quinoa & Rice Bowl",
+          "description": "180g grilled chicken breast, herb brown rice, roasted veggies, yogurt dip.",
+          "category": "Protein Bowls",
+          "price": 149,
+          "isVeg": false,
+          "isBestseller": true,
+          "prepMins": 14,
+          "calories": 470,
+          "isJainFriendly": false,
+          "spiceLevel": "Spicy",
+          "allergens": [
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "fm-2",
+          "restaurantId": "rest-fit-macros",
+          "name": "Smoked Paneer & Chickpea Macro Salad",
+          "description": "36g protein bowl with spiced paneer, boiled chickpeas, crisp greens.",
+          "category": "Protein Bowls",
+          "price": 129,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 11,
+          "calories": 410,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "fm-3",
+          "restaurantId": "rest-fit-macros",
+          "name": "4-Egg White & Avocado Wheat Wrap",
+          "description": "High-protein whole wheat wrap with peppered egg whites and salsa.",
+          "category": "Wraps",
+          "price": 115,
+          "isVeg": false,
+          "prepMins": 10,
+          "calories": 360,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "fm-4",
+          "restaurantId": "rest-fit-macros",
+          "name": "Peanut Butter Banana Whey Smoothie",
+          "description": "25g whey protein blended with roasted peanut butter, oats, and banana.",
+          "category": "Smoothies",
+          "price": 119,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 6,
+          "calories": 330,
+          "spiceLevel": "Medium",
+          "allergens": [
+            "Dairy",
+            "Nuts"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "fm-5",
+          "restaurantId": "rest-fit-macros",
+          "name": "Roasted Sweet Potato & Hummus Plate",
+          "description": "Baked spiced sweet potato wedges with garlic hummus and pita.",
+          "category": "Wraps",
+          "price": 109,
+          "isVeg": true,
+          "prepMins": 10,
+          "calories": 350,
+          "isJainFriendly": false,
+          "spiceLevel": "Medium",
+          "allergens": [],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 13
+    },
+    {
+      "id": "rest-sweet-crave",
+      "name": "Campus Crave Desserts & Waffles",
+      "cuisines": [
+        "Desserts",
+        "Waffles",
+        "Beverages"
+      ],
+      "rating": 4.7,
+      "deliveryMins": 20,
+      "distanceKm": 1.5,
+      "avgCostForOne": 105,
+      "minOrderValue": 149,
+      "isOpen": true,
+      "closingTime": "01:00 AM",
+      "imageUrl": "",
+      "locality": "KIIT Square, Bhubaneswar",
+      "offerBanner": "Birthday & hostel treat combos at ₹95",
+      "menu": [
+        {
+          "id": "sc-1",
+          "restaurantId": "rest-sweet-crave",
+          "name": "Triple Chocolate Belgian Waffle",
+          "description": "Warm crispy waffle drizzled with dark, milk, and white chocolate.",
+          "category": "Waffles",
+          "price": 119,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 10,
+          "calories": 440,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy",
+            "Gluten"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "sc-2",
+          "restaurantId": "rest-sweet-crave",
+          "name": "Warm Walnut Fudge Brownie & Ice Cream",
+          "description": "Gooey dark cocoa brownie served with a tub of vanilla bean ice cream.",
+          "category": "Desserts",
+          "price": 105,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "isBestseller": true,
+          "prepMins": 8,
+          "calories": 410,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy",
+            "Gluten",
+            "Nuts"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "sc-3",
+          "restaurantId": "rest-sweet-crave",
+          "name": "KitKat Crunch Oreo Shake",
+          "description": "Chilled milkshake blended with Oreo cookies and KitKat crumble.",
+          "category": "Beverages",
+          "price": 95,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 6,
+          "calories": 360,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "sc-4",
+          "restaurantId": "rest-sweet-crave",
+          "name": "Blueberry Cheesecake Jar (Eggless)",
+          "description": "Layered cream cheese mousse, biscuit crumble, and blueberry compote.",
+          "category": "Desserts",
+          "price": 125,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 5,
+          "calories": 380,
+          "spiceLevel": "Mild",
+          "allergens": [
+            "Dairy",
+            "Egg"
+          ],
+          "isAvailable": true
+        },
+        {
+          "id": "sc-5",
+          "restaurantId": "rest-sweet-crave",
+          "name": "Lotus Biscoff Mini Pancake Stack (8 pcs)",
+          "description": "Fluffy bite-sized pancakes glazed with warm Biscoff cookie spread.",
+          "category": "Waffles",
+          "price": 129,
+          "isVeg": true,
+          "isJainFriendly": true,
+          "prepMins": 9,
+          "calories": 450,
+          "spiceLevel": "Medium",
+          "allergens": [],
+          "isAvailable": true
+        }
+      ],
+      "prepMins": 12
+    }
+  ],
+  "circles": [
+    {
+      "id": "cir-block-a-dinner",
+      "name": "Hostel Block A – Dinner",
+      "inviteCode": "GEC-402",
+      "campusName": "Gandhi Engineering College, Bhubaneswar",
+      "addressType": "Campus Gate",
+      "dropPoint": "Hostel Block A Main Gate",
+      "occasion": "Dinner",
+      "orderDeadline": "09:15 PM",
+      "isRecurring": true,
+      "isCartLocked": false,
+      "lockedByName": null,
+      "hostUserId": "stu-piyush",
+      "lockedRestaurantId": "rest-biryani-craft",
+      "lockedRestaurantName": "Nizam Handi Biryani House",
+      "appliedCouponCode": "CAMPUS60",
+      "members": [
+        {
+          "userId": "stu-piyush",
+          "name": "Piyush Kumar",
+          "hostelBlock": "Hostel Block A · Room 204",
+          "budget": 140,
+          "dietaryPref": "Non-Veg",
+          "cravingNote": "Spicy biryani or chicken burger under ₹140",
+          "paidStatus": "paid",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        },
+        {
+          "userId": "stu-ananya",
+          "name": "Ananya Mishra",
+          "hostelBlock": "Girls Hostel 2 · Room 118",
+          "budget": 120,
+          "dietaryPref": "Veg",
+          "cravingNote": "Paneer dish, pure veg only",
+          "paidStatus": "paid",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        },
+        {
+          "userId": "stu-rohan",
+          "name": "Rohan Das",
+          "hostelBlock": "Hostel Block A · Room 209",
+          "budget": 150,
+          "dietaryPref": "Any",
+          "cravingNote": "Filling dinner combo",
+          "paidStatus": "pending",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        },
+        {
+          "userId": "stu-sneha",
+          "name": "Sneha Panda",
+          "hostelBlock": "Hostel Block B · Room 312",
+          "budget": 110,
+          "dietaryPref": "Eggetarian",
+          "cravingNote": "Egg biryani or roll under ₹110",
+          "paidStatus": "pending",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        }
+      ],
+      "cart": [
+        {
+          "id": "ci-1",
+          "restaurantId": "rest-biryani-craft",
+          "restaurantName": "Nizam Handi Biryani House",
+          "menuItemId": "bh-1",
+          "name": "Student Mini Chicken Dum Biryani",
+          "price": 119,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        },
+        {
+          "id": "ci-2",
+          "restaurantId": "rest-biryani-craft",
+          "restaurantName": "Nizam Handi Biryani House",
+          "menuItemId": "bh-2",
+          "name": "Subz Paneer Dum Biryani",
+          "price": 109,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-ananya",
+          "addedByName": "Ananya Mishra"
+        },
+        {
+          "id": "ci-3",
+          "restaurantId": "rest-biryani-craft",
+          "restaurantName": "Nizam Handi Biryani House",
+          "menuItemId": "bh-3",
+          "name": "Double Egg Masala Biryani",
+          "price": 99,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-sneha",
+          "addedByName": "Sneha Panda"
+        }
+      ],
+      "createdAt": "2026-12-07T07:27:43.507Z"
+    },
+    {
+      "id": "cir-library-night",
+      "name": "Central Library – Late Night Study",
+      "inviteCode": "LIB-918",
+      "campusName": "Gandhi Engineering College, Bhubaneswar",
+      "addressType": "Classroom",
+      "dropPoint": "Central Library Porch",
+      "occasion": "Late-Night",
+      "orderDeadline": "11:45 PM",
+      "isRecurring": true,
+      "isCartLocked": false,
+      "lockedByName": null,
+      "hostUserId": "stu-piyush",
+      "lockedRestaurantId": null,
+      "lockedRestaurantName": null,
+      "appliedCouponCode": null,
+      "members": [
+        {
+          "userId": "stu-piyush",
+          "name": "Piyush Kumar",
+          "hostelBlock": "Hostel Block A · Room 204",
+          "budget": 130,
+          "dietaryPref": "Any",
+          "cravingNote": "Maggi or cold coffee for exam prep",
+          "paidStatus": "pending",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        },
+        {
+          "userId": "stu-rohan",
+          "name": "Rohan Das",
+          "hostelBlock": "Hostel Block A · Room 209",
+          "budget": 130,
+          "dietaryPref": "Veg",
+          "cravingNote": "Cheese Maggi or grilled toastie",
+          "paidStatus": "pending",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        }
+      ],
+      "cart": [],
+      "createdAt": "2026-12-07T07:27:43.507Z"
+    },
+    {
+      "id": "cir-placement-lunch",
+      "name": "Placement Cell – Lunch Break",
+      "inviteCode": "PLC-214",
+      "campusName": "Gandhi Engineering College, Bhubaneswar",
+      "addressType": "Classroom",
+      "dropPoint": "Academic Block B · Room 302",
+      "occasion": "Lunch",
+      "orderDeadline": "01:05 PM",
+      "isRecurring": true,
+      "isCartLocked": false,
+      "lockedByName": null,
+      "hostUserId": "stu-piyush",
+      "lockedRestaurantId": null,
+      "lockedRestaurantName": null,
+      "appliedCouponCode": null,
+      "members": [
+        {
+          "userId": "stu-piyush",
+          "name": "Piyush Kumar",
+          "hostelBlock": "Hostel Block A · Room 204",
+          "budget": 140,
+          "dietaryPref": "Non-Veg",
+          "cravingNote": "High protein chicken bowl",
+          "paidStatus": "pending",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        },
+        {
+          "userId": "stu-ananya",
+          "name": "Ananya Mishra",
+          "hostelBlock": "Girls Hostel 2 · Room 118",
+          "budget": 120,
+          "dietaryPref": "Jain",
+          "cravingNote": "Jain friendly paneer bowl",
+          "paidStatus": "pending",
+          "joinedAt": "2026-12-07T07:27:43.507Z"
+        }
+      ],
+      "cart": [],
+      "createdAt": "2026-12-07T07:27:43.507Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-9051",
+      "circleId": "cir-block-a-dinner",
+      "circleName": "Hostel Block A – Dinner",
+      "restaurantId": "rest-biryani-craft",
+      "restaurantName": "Nizam Handi Biryani House",
+      "addressType": "Campus Gate",
+      "dropPoint": "Hostel Block A Main Gate",
+      "contactPhone": "9876543210",
+      "deliveryInstructions": "Call on arrival at gate.",
+      "paymentMethod": "UPI",
+      "paymentStatus": "paid_simulated",
+      "estimatedWindow": "24-30 mins",
+      "items": [
+        {
+          "id": "ord-9051-it-0",
+          "restaurantId": "rest-biryani-craft",
+          "restaurantName": "Nizam Handi Biryani House",
+          "menuItemId": "bh-1",
+          "name": "Student Mini Chicken Dum Biryani",
+          "price": 119,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        },
+        {
+          "id": "ord-9051-it-1",
+          "restaurantId": "rest-biryani-craft",
+          "restaurantName": "Nizam Handi Biryani House",
+          "menuItemId": "bh-2",
+          "name": "Subz Paneer Dum Biryani",
+          "price": 109,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-ananya",
+          "addedByName": "Ananya Mishra"
+        },
+        {
+          "id": "ord-9051-it-2",
+          "restaurantId": "rest-biryani-craft",
+          "restaurantName": "Nizam Handi Biryani House",
+          "menuItemId": "bh-3",
+          "name": "Double Egg Masala Biryani",
+          "price": 99,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-sneha",
+          "addedByName": "Sneha Panda"
+        }
+      ],
+      "billSummary": {
+        "itemsSubtotal": 327,
+        "minOrderRequired": 149,
+        "meetsMinOrder": true,
+        "deliveryFee": 0,
+        "deliveryWaived": true,
+        "freeDeliveryThreshold": 299,
+        "taxesAndPackaging": 28,
+        "couponCode": "CAMPUS60",
+        "couponDiscount": 60,
+        "grandTotal": 295,
+        "soloComparisonFees": 105,
+        "estimatedGroupSavings": 165,
+        "memberSplits": [
+          {
+            "userId": "stu-piyush",
+            "name": "Piyush Kumar",
+            "budget": 140,
+            "itemsSubtotal": 119,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 10,
+            "shareOfDiscount": 22,
+            "netPayable": 108,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9051-it-0",
+                "restaurantId": "rest-biryani-craft",
+                "restaurantName": "Nizam Handi Biryani House",
+                "menuItemId": "bh-1",
+                "name": "Student Mini Chicken Dum Biryani",
+                "price": 119,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-piyush",
+                "addedByName": "Piyush Kumar"
+              }
+            ]
+          },
+          {
+            "userId": "stu-ananya",
+            "name": "Ananya Mishra",
+            "budget": 140,
+            "itemsSubtotal": 109,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 9,
+            "shareOfDiscount": 20,
+            "netPayable": 98,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9051-it-1",
+                "restaurantId": "rest-biryani-craft",
+                "restaurantName": "Nizam Handi Biryani House",
+                "menuItemId": "bh-2",
+                "name": "Subz Paneer Dum Biryani",
+                "price": 109,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-ananya",
+                "addedByName": "Ananya Mishra"
+              }
+            ]
+          },
+          {
+            "userId": "stu-sneha",
+            "name": "Sneha Panda",
+            "budget": 140,
+            "itemsSubtotal": 99,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 8,
+            "shareOfDiscount": 18,
+            "netPayable": 89,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9051-it-2",
+                "restaurantId": "rest-biryani-craft",
+                "restaurantName": "Nizam Handi Biryani House",
+                "menuItemId": "bh-3",
+                "name": "Double Egg Masala Biryani",
+                "price": 99,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-sneha",
+                "addedByName": "Sneha Panda"
+              }
+            ]
+          }
+        ]
+      },
+      "placedByUserId": "stu-piyush",
+      "placedByName": "Piyush Kumar",
+      "placedAt": "2026-12-07T07:09:43.509Z",
+      "stage": "placed",
+      "statusHistory": [
+        {
+          "stage": "placed",
+          "note": "Group order submitted by host",
+          "timestamp": "2026-12-07T07:09:43.509Z"
+        }
+      ],
+      "mcpMode": "demo_fallback",
+      "swiggyOrderRef": "SWG-GEC-9051"
+    },
+    {
+      "id": "ord-9048",
+      "circleId": "cir-block-a-dinner",
+      "circleName": "Hostel Block A – Dinner",
+      "restaurantId": "rest-campus-grill",
+      "restaurantName": "Hostel Smash Burger & Grill",
+      "addressType": "Hostel",
+      "dropPoint": "Hostel Block A · Room 204",
+      "contactPhone": "9876543210",
+      "deliveryInstructions": "Call on arrival at gate.",
+      "paymentMethod": "UPI",
+      "paymentStatus": "paid_simulated",
+      "estimatedWindow": "19-25 mins",
+      "items": [
+        {
+          "id": "ord-9048-it-0",
+          "restaurantId": "rest-campus-grill",
+          "restaurantName": "Hostel Smash Burger & Grill",
+          "menuItemId": "cg-1",
+          "name": "Classic Crispy Chicken Smash Burger",
+          "price": 105,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        },
+        {
+          "id": "ord-9048-it-1",
+          "restaurantId": "rest-campus-grill",
+          "restaurantName": "Hostel Smash Burger & Grill",
+          "menuItemId": "cg-3",
+          "name": "Peri-Peri Paneer Club Sandwich",
+          "price": 95,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-ananya",
+          "addedByName": "Ananya Mishra"
+        },
+        {
+          "id": "ord-9048-it-2",
+          "restaurantId": "rest-campus-grill",
+          "restaurantName": "Hostel Smash Burger & Grill",
+          "menuItemId": "cg-4",
+          "name": "Double Cheddar Egg & Chicken Melt",
+          "price": 125,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-rohan",
+          "addedByName": "Rohan Das"
+        },
+        {
+          "id": "ord-9048-it-3",
+          "restaurantId": "rest-campus-grill",
+          "restaurantName": "Hostel Smash Burger & Grill",
+          "menuItemId": "cg-2",
+          "name": "Herb Aloo & Cheese Melt Burger",
+          "price": 89,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-sneha",
+          "addedByName": "Sneha Panda"
+        }
+      ],
+      "billSummary": {
+        "itemsSubtotal": 414,
+        "minOrderRequired": 149,
+        "meetsMinOrder": true,
+        "deliveryFee": 0,
+        "deliveryWaived": true,
+        "freeDeliveryThreshold": 299,
+        "taxesAndPackaging": 33,
+        "couponCode": "HOSTELPARTY",
+        "couponDiscount": 83,
+        "grandTotal": 364,
+        "soloComparisonFees": 140,
+        "estimatedGroupSavings": 223,
+        "memberSplits": [
+          {
+            "userId": "stu-piyush",
+            "name": "Piyush Kumar",
+            "budget": 140,
+            "itemsSubtotal": 105,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 8,
+            "shareOfDiscount": 21,
+            "netPayable": 92,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9048-it-0",
+                "restaurantId": "rest-campus-grill",
+                "restaurantName": "Hostel Smash Burger & Grill",
+                "menuItemId": "cg-1",
+                "name": "Classic Crispy Chicken Smash Burger",
+                "price": 105,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-piyush",
+                "addedByName": "Piyush Kumar"
+              }
+            ]
+          },
+          {
+            "userId": "stu-ananya",
+            "name": "Ananya Mishra",
+            "budget": 140,
+            "itemsSubtotal": 95,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 8,
+            "shareOfDiscount": 19,
+            "netPayable": 84,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9048-it-1",
+                "restaurantId": "rest-campus-grill",
+                "restaurantName": "Hostel Smash Burger & Grill",
+                "menuItemId": "cg-3",
+                "name": "Peri-Peri Paneer Club Sandwich",
+                "price": 95,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-ananya",
+                "addedByName": "Ananya Mishra"
+              }
+            ]
+          },
+          {
+            "userId": "stu-rohan",
+            "name": "Rohan Das",
+            "budget": 140,
+            "itemsSubtotal": 125,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 10,
+            "shareOfDiscount": 25,
+            "netPayable": 110,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9048-it-2",
+                "restaurantId": "rest-campus-grill",
+                "restaurantName": "Hostel Smash Burger & Grill",
+                "menuItemId": "cg-4",
+                "name": "Double Cheddar Egg & Chicken Melt",
+                "price": 125,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-rohan",
+                "addedByName": "Rohan Das"
+              }
+            ]
+          },
+          {
+            "userId": "stu-sneha",
+            "name": "Sneha Panda",
+            "budget": 140,
+            "itemsSubtotal": 89,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 7,
+            "shareOfDiscount": 18,
+            "netPayable": 78,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9048-it-3",
+                "restaurantId": "rest-campus-grill",
+                "restaurantName": "Hostel Smash Burger & Grill",
+                "menuItemId": "cg-2",
+                "name": "Herb Aloo & Cheese Melt Burger",
+                "price": 89,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-sneha",
+                "addedByName": "Sneha Panda"
+              }
+            ]
+          }
+        ]
+      },
+      "placedByUserId": "stu-piyush",
+      "placedByName": "Piyush Kumar",
+      "placedAt": "2026-12-07T05:27:43.509Z",
+      "stage": "picked_up",
+      "statusHistory": [
+        {
+          "stage": "placed",
+          "note": "Group order submitted by host",
+          "timestamp": "2026-12-07T05:27:43.509Z"
+        },
+        {
+          "stage": "picked_up",
+          "note": "Kitchen confirmed and preparing basket",
+          "timestamp": "2026-12-07T05:27:43.509Z"
+        }
+      ],
+      "mcpMode": "demo_fallback",
+      "swiggyOrderRef": "SWG-GEC-9048"
+    },
+    {
+      "id": "ord-9045",
+      "circleId": "cir-library-night",
+      "circleName": "Central Library – Late Night Study",
+      "restaurantId": "rest-chai-night",
+      "restaurantName": "Midnight Chai & Maggie Canteen",
+      "addressType": "Classroom",
+      "dropPoint": "Central Library Porch",
+      "contactPhone": "9876543210",
+      "deliveryInstructions": "Call on arrival at gate.",
+      "paymentMethod": "UPI",
+      "paymentStatus": "paid_simulated",
+      "estimatedWindow": "14-20 mins",
+      "items": [
+        {
+          "id": "ord-9045-it-0",
+          "restaurantId": "rest-chai-night",
+          "restaurantName": "Midnight Chai & Maggie Canteen",
+          "menuItemId": "cn-1",
+          "name": "Cheese Corn Masala Maggi Bowl",
+          "price": 79,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-rohan",
+          "addedByName": "Rohan Das"
+        },
+        {
+          "id": "ord-9045-it-1",
+          "restaurantId": "rest-chai-night",
+          "restaurantName": "Midnight Chai & Maggie Canteen",
+          "menuItemId": "cn-2",
+          "name": "Egg Bhurji Tadka Maggi",
+          "price": 89,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        },
+        {
+          "id": "ord-9045-it-2",
+          "restaurantId": "rest-chai-night",
+          "restaurantName": "Midnight Chai & Maggie Canteen",
+          "menuItemId": "cn-3",
+          "name": "Bun Maska & Adrak Chai Flask (2 Cups)",
+          "price": 69,
+          "isVeg": true,
+          "quantity": 2,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        }
+      ],
+      "billSummary": {
+        "itemsSubtotal": 306,
+        "minOrderRequired": 149,
+        "meetsMinOrder": true,
+        "deliveryFee": 0,
+        "deliveryWaived": true,
+        "freeDeliveryThreshold": 299,
+        "taxesAndPackaging": 27,
+        "couponCode": "NIGHTFUEL40",
+        "couponDiscount": 40,
+        "grandTotal": 293,
+        "soloComparisonFees": 70,
+        "estimatedGroupSavings": 110,
+        "memberSplits": [
+          {
+            "userId": "stu-rohan",
+            "name": "Rohan Das",
+            "budget": 140,
+            "itemsSubtotal": 79,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 7,
+            "shareOfDiscount": 10,
+            "netPayable": 76,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9045-it-0",
+                "restaurantId": "rest-chai-night",
+                "restaurantName": "Midnight Chai & Maggie Canteen",
+                "menuItemId": "cn-1",
+                "name": "Cheese Corn Masala Maggi Bowl",
+                "price": 79,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-rohan",
+                "addedByName": "Rohan Das"
+              }
+            ]
+          },
+          {
+            "userId": "stu-piyush",
+            "name": "Piyush Kumar",
+            "budget": 140,
+            "itemsSubtotal": 227,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 20,
+            "shareOfDiscount": 30,
+            "netPayable": 217,
+            "withinBudget": false,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9045-it-1",
+                "restaurantId": "rest-chai-night",
+                "restaurantName": "Midnight Chai & Maggie Canteen",
+                "menuItemId": "cn-2",
+                "name": "Egg Bhurji Tadka Maggi",
+                "price": 89,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-piyush",
+                "addedByName": "Piyush Kumar"
+              },
+              {
+                "id": "ord-9045-it-2",
+                "restaurantId": "rest-chai-night",
+                "restaurantName": "Midnight Chai & Maggie Canteen",
+                "menuItemId": "cn-3",
+                "name": "Bun Maska & Adrak Chai Flask (2 Cups)",
+                "price": 69,
+                "isVeg": true,
+                "quantity": 2,
+                "addedByUserId": "stu-piyush",
+                "addedByName": "Piyush Kumar"
+              }
+            ]
+          }
+        ]
+      },
+      "placedByUserId": "stu-piyush",
+      "placedByName": "Piyush Kumar",
+      "placedAt": "2026-12-06T21:27:43.509Z",
+      "stage": "delivered",
+      "statusHistory": [
+        {
+          "stage": "placed",
+          "note": "Group order submitted by host",
+          "timestamp": "2026-12-06T21:27:43.509Z"
+        },
+        {
+          "stage": "delivered",
+          "note": "Delivered at campus drop point",
+          "timestamp": "2026-12-06T21:27:43.509Z"
+        }
+      ],
+      "mcpMode": "demo_fallback",
+      "swiggyOrderRef": "SWG-GEC-9045"
+    },
+    {
+      "id": "ord-9042",
+      "circleId": "cir-placement-lunch",
+      "circleName": "Placement Cell – Lunch Break",
+      "restaurantId": "rest-kathi-bowls",
+      "restaurantName": "Campus Bowl & Kathi Co.",
+      "addressType": "Classroom",
+      "dropPoint": "Academic Block B · Room 302",
+      "contactPhone": "9876543210",
+      "deliveryInstructions": "Call on arrival at gate.",
+      "paymentMethod": "UPI",
+      "paymentStatus": "paid_simulated",
+      "estimatedWindow": "21-27 mins",
+      "items": [
+        {
+          "id": "ord-9042-it-0",
+          "restaurantId": "rest-kathi-bowls",
+          "restaurantName": "Campus Bowl & Kathi Co.",
+          "menuItemId": "kb-1",
+          "name": "Kolkata Double Egg Chicken Kathi Roll",
+          "price": 109,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        },
+        {
+          "id": "ord-9042-it-1",
+          "restaurantId": "rest-kathi-bowls",
+          "restaurantName": "Campus Bowl & Kathi Co.",
+          "menuItemId": "kb-3",
+          "name": "Tandoori Paneer Protein Rice Bowl",
+          "price": 129,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-ananya",
+          "addedByName": "Ananya Mishra"
+        },
+        {
+          "id": "ord-9042-it-2",
+          "restaurantId": "rest-kathi-bowls",
+          "restaurantName": "Campus Bowl & Kathi Co.",
+          "menuItemId": "kb-4",
+          "name": "Butter Chicken & Mini Naan Bowl",
+          "price": 135,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-rohan",
+          "addedByName": "Rohan Das"
+        }
+      ],
+      "billSummary": {
+        "itemsSubtotal": 373,
+        "minOrderRequired": 149,
+        "meetsMinOrder": true,
+        "deliveryFee": 0,
+        "deliveryWaived": true,
+        "freeDeliveryThreshold": 299,
+        "taxesAndPackaging": 31,
+        "couponCode": "CAMPUS60",
+        "couponDiscount": 60,
+        "grandTotal": 344,
+        "soloComparisonFees": 105,
+        "estimatedGroupSavings": 165,
+        "memberSplits": [
+          {
+            "userId": "stu-piyush",
+            "name": "Piyush Kumar",
+            "budget": 140,
+            "itemsSubtotal": 109,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 9,
+            "shareOfDiscount": 18,
+            "netPayable": 101,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9042-it-0",
+                "restaurantId": "rest-kathi-bowls",
+                "restaurantName": "Campus Bowl & Kathi Co.",
+                "menuItemId": "kb-1",
+                "name": "Kolkata Double Egg Chicken Kathi Roll",
+                "price": 109,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-piyush",
+                "addedByName": "Piyush Kumar"
+              }
+            ]
+          },
+          {
+            "userId": "stu-ananya",
+            "name": "Ananya Mishra",
+            "budget": 140,
+            "itemsSubtotal": 129,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 11,
+            "shareOfDiscount": 21,
+            "netPayable": 119,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9042-it-1",
+                "restaurantId": "rest-kathi-bowls",
+                "restaurantName": "Campus Bowl & Kathi Co.",
+                "menuItemId": "kb-3",
+                "name": "Tandoori Paneer Protein Rice Bowl",
+                "price": 129,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-ananya",
+                "addedByName": "Ananya Mishra"
+              }
+            ]
+          },
+          {
+            "userId": "stu-rohan",
+            "name": "Rohan Das",
+            "budget": 140,
+            "itemsSubtotal": 135,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 11,
+            "shareOfDiscount": 22,
+            "netPayable": 124,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9042-it-2",
+                "restaurantId": "rest-kathi-bowls",
+                "restaurantName": "Campus Bowl & Kathi Co.",
+                "menuItemId": "kb-4",
+                "name": "Butter Chicken & Mini Naan Bowl",
+                "price": 135,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-rohan",
+                "addedByName": "Rohan Das"
+              }
+            ]
+          }
+        ]
+      },
+      "placedByUserId": "stu-piyush",
+      "placedByName": "Piyush Kumar",
+      "placedAt": "2026-12-06T05:27:43.509Z",
+      "stage": "delivered",
+      "statusHistory": [
+        {
+          "stage": "placed",
+          "note": "Group order submitted by host",
+          "timestamp": "2026-12-06T05:27:43.509Z"
+        },
+        {
+          "stage": "delivered",
+          "note": "Delivered at campus drop point",
+          "timestamp": "2026-12-06T05:27:43.509Z"
+        }
+      ],
+      "mcpMode": "demo_fallback",
+      "swiggyOrderRef": "SWG-GEC-9042"
+    },
+    {
+      "id": "ord-9039",
+      "circleId": "cir-block-a-dinner",
+      "circleName": "Hostel Block A – Dinner",
+      "restaurantId": "rest-woodfire-slice",
+      "restaurantName": "OvenCraft Campus Pizzeria",
+      "addressType": "Campus Gate",
+      "dropPoint": "Hostel Block A Main Gate",
+      "contactPhone": "9876543210",
+      "deliveryInstructions": "Call on arrival at gate.",
+      "paymentMethod": "UPI",
+      "paymentStatus": "paid_simulated",
+      "estimatedWindow": "26-32 mins",
+      "items": [
+        {
+          "id": "ord-9039-it-0",
+          "restaurantId": "rest-woodfire-slice",
+          "restaurantName": "OvenCraft Campus Pizzeria",
+          "menuItemId": "oc-2",
+          "name": "Peri-Peri Paneer Personal Pizza (7\")",
+          "price": 139,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-ananya",
+          "addedByName": "Ananya Mishra"
+        },
+        {
+          "id": "ord-9039-it-1",
+          "restaurantId": "rest-woodfire-slice",
+          "restaurantName": "OvenCraft Campus Pizzeria",
+          "menuItemId": "oc-3",
+          "name": "Smoked BBQ Chicken Pizza (7\")",
+          "price": 149,
+          "isVeg": false,
+          "quantity": 1,
+          "addedByUserId": "stu-piyush",
+          "addedByName": "Piyush Kumar"
+        },
+        {
+          "id": "ord-9039-it-2",
+          "restaurantId": "rest-woodfire-slice",
+          "restaurantName": "OvenCraft Campus Pizzeria",
+          "menuItemId": "oc-4",
+          "name": "Cheesy Garlic Breadsticks (4 pcs)",
+          "price": 89,
+          "isVeg": true,
+          "quantity": 1,
+          "addedByUserId": "stu-sneha",
+          "addedByName": "Sneha Panda"
+        }
+      ],
+      "billSummary": {
+        "itemsSubtotal": 377,
+        "minOrderRequired": 149,
+        "meetsMinOrder": true,
+        "deliveryFee": 0,
+        "deliveryWaived": true,
+        "freeDeliveryThreshold": 299,
+        "taxesAndPackaging": 31,
+        "couponCode": "HOSTELPARTY",
+        "couponDiscount": 75,
+        "grandTotal": 333,
+        "soloComparisonFees": 105,
+        "estimatedGroupSavings": 180,
+        "memberSplits": [
+          {
+            "userId": "stu-ananya",
+            "name": "Ananya Mishra",
+            "budget": 140,
+            "itemsSubtotal": 139,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 11,
+            "shareOfDiscount": 28,
+            "netPayable": 124,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9039-it-0",
+                "restaurantId": "rest-woodfire-slice",
+                "restaurantName": "OvenCraft Campus Pizzeria",
+                "menuItemId": "oc-2",
+                "name": "Peri-Peri Paneer Personal Pizza (7\")",
+                "price": 139,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-ananya",
+                "addedByName": "Ananya Mishra"
+              }
+            ]
+          },
+          {
+            "userId": "stu-piyush",
+            "name": "Piyush Kumar",
+            "budget": 140,
+            "itemsSubtotal": 149,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 12,
+            "shareOfDiscount": 30,
+            "netPayable": 131,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9039-it-1",
+                "restaurantId": "rest-woodfire-slice",
+                "restaurantName": "OvenCraft Campus Pizzeria",
+                "menuItemId": "oc-3",
+                "name": "Smoked BBQ Chicken Pizza (7\")",
+                "price": 149,
+                "isVeg": false,
+                "quantity": 1,
+                "addedByUserId": "stu-piyush",
+                "addedByName": "Piyush Kumar"
+              }
+            ]
+          },
+          {
+            "userId": "stu-sneha",
+            "name": "Sneha Panda",
+            "budget": 140,
+            "itemsSubtotal": 89,
+            "shareOfDelivery": 0,
+            "shareOfTaxes": 7,
+            "shareOfDiscount": 18,
+            "netPayable": 78,
+            "withinBudget": true,
+            "paidStatus": "paid",
+            "items": [
+              {
+                "id": "ord-9039-it-2",
+                "restaurantId": "rest-woodfire-slice",
+                "restaurantName": "OvenCraft Campus Pizzeria",
+                "menuItemId": "oc-4",
+                "name": "Cheesy Garlic Breadsticks (4 pcs)",
+                "price": 89,
+                "isVeg": true,
+                "quantity": 1,
+                "addedByUserId": "stu-sneha",
+                "addedByName": "Sneha Panda"
+              }
+            ]
+          }
+        ]
+      },
+      "placedByUserId": "stu-piyush",
+      "placedByName": "Piyush Kumar",
+      "placedAt": "2026-12-05T03:27:43.509Z",
+      "stage": "delivered",
+      "statusHistory": [
+        {
+          "stage": "placed",
+          "note": "Group order submitted by host",
+          "timestamp": "2026-12-05T03:27:43.509Z"
+        },
+        {
+          "stage": "delivered",
+          "note": "Delivered at campus drop point",
+          "timestamp": "2026-12-05T03:27:43.509Z"
+        }
+      ],
+      "mcpMode": "demo_fallback",
+      "swiggyOrderRef": "SWG-GEC-9039"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-608ba34e",
+      "circleId": "cir-block-a-dinner",
+      "title": "Order Cutoff Reminder · 09:15 PM",
+      "message": "Piyush Kumar reminded Hostel Block A – Dinner members to finalize items before 09:15 PM.",
+      "type": "reminder",
+      "read": false,
+      "createdAt": "2026-12-07T07:28:13.645Z"
+    },
+    {
+      "id": "ntf-ab6311da",
+      "circleId": "cir-block-a-dinner",
+      "title": "Shared Cart Unlocked",
+      "message": "Piyush Kumar unlocked Hostel Block A – Dinner before checkout.",
+      "type": "cart",
+      "read": false,
+      "createdAt": "2026-12-07T07:28:13.599Z"
+    },
+    {
+      "id": "ntf-e90f00f1",
+      "circleId": "cir-block-a-dinner",
+      "title": "Shared Cart Locked",
+      "message": "Piyush Kumar locked Hostel Block A – Dinner before checkout.",
+      "type": "cart",
+      "read": false,
+      "createdAt": "2026-12-07T07:28:13.593Z"
+    },
+    {
+      "id": "ntf-1",
+      "circleId": "cir-block-a-dinner",
+      "title": "Order SWG-GEC-9048 Picked Up",
+      "message": "Rider has picked up your Hostel Smash Burger group order. Arriving in ~12 mins.",
+      "type": "order",
+      "read": false,
+      "createdAt": "2026-12-07T07:27:43.507Z"
+    },
+    {
+      "id": "ntf-2",
+      "circleId": "cir-block-a-dinner",
+      "title": "New Incoming Order for Nizam Handi",
+      "message": "Order SWG-GEC-9051 (₹302) is awaiting restaurant partner confirmation.",
+      "type": "partner",
+      "read": false,
+      "createdAt": "2026-12-07T07:27:43.507Z"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+About the Competition
+Food for Thought 2.0 invites students to solve a real business problem using insights from their own campus. Build a portfolio-worthy case, explore how Swiggy Food and Dineout serve student needs, gain exposure to Swiggy’s business teams and leadership, and compete for cash rewards and a pre-placement interview opportunity.
+Problem Statement:
+What should Swiggy build next for India’s college students?
+College life is evolving, but many student needs around food, dining, and consumption remain underserved.
+
+Identify an unmet student need, validate it on campus, and propose a solution that delivers value to students and creates a sustainable business opportunity for Swiggy.
+
+Your solution could be a new product, feature, service, partnership, experience, operational solution, or AI-powered intervention, with a clear link to Swiggy’s core ecosystem.
+What fits within the challenge:
+Solutions should ideally address opportunities connected to one or more of the following:
+- Food ordering, discovery and delivery
+- Dining out and restaurant experiences
+- Delivery and fulfilment experience
+- Student affordability, rewards, loyalty and engagement
+- Campus occasions, communities and group experiences
+- AI-led solutions that improve any of the above experiences
+The key question teams should answer:
+- Why Swiggy should solve this problem
+- How the solution creates value for students
+- How it can create measurable business impact
+- How the solution can realistically be piloted and scaled
+A demo or prototype is mandatory.
+What is outside the scope
+Ideas that require Swiggy to enter completely unrelated categories with no natural link to its existing ecosystem or capabilities should be avoided.
+Key dates
+2026–27
+1. Registration closes7 Dec 2026
+2. Submission deadline22 Dec 2026
+3. Result of Round 131 Dec 2026
+4. National finale15 Jan 2027
+Evaluation Framework
+Submissions will be evaluated across two components:
+- Business Case Submission- 70% weightage
+- Prototype Demonstration- 30% weightage
+The business case will be evaluated on the strength of the insight, quality of the proposed solution, business impact, feasibility and scalability.
+
+The prototype will be evaluated on how effectively the team brings the proposed solution to working experience, demonstrates the core user journey and leverages the available Swiggy MCP capabilities.
+Expected Submission
+
+a. Business Case Submission - 70% Weightage
+Teams will submit a presentation of up to 5 slides covering:
+- Campus Insight: The student behaviour, unmet need, operational challenge or business opportunity identified by the team.
+- Proposed Solution: The solution could be a product, AI-powered solution, tool, automation, marketing intervention, partnership, operational improvement or community-led initiative.
+- User Journey & Experience: How the proposed solution would work in practice, including how students, restaurant partners, delivery partners or internal teams would interact with and benefit from it.
+- Business Impact: The potential impact on Swiggy and its ecosystem. This could include adoption, transactions, frequency, retention, revenue, cost savings, operational efficiency, productivity or customer experience, depending on the solution.
+- Execution Plan: How the solution can be piloted and scaled, including the implementation approach, estimated cost, dependencies, risks and measurable success metrics.
+Primary Research Requirement
+Each submission must include at least one form of campus-level validation, such as:
+- Student survey
+- Student interviews
+- Campus observations
+- Small experiment
+- Prototype or concept test
+Teams should highlight the key insight from their research and explain how it influenced the proposed solution.
+b. Prototype Submission - 30% Weightage
+Teams must submit a short video walkthrough of a functional or simulated prototype (preferably a webapp) that demonstrates how their proposed solution would work in practice.
+
+The prototype should bring the proposed business case to life- it is not a separate idea.
+
+Teams should demonstrate:
+- Problem-Solution Fit: How the prototype addresses the problem identified in the business case.
+- Core User Journey: How the intended user interacts with the solution from start to finish.
+- Swiggy MCP Usage: Teams should use the available Swiggy MCP capabilities wherever relevant.
+- Feasibility: The prototype should demonstrate the core functionality or experience. A production-ready application is not required.
+Submission Format: A video walkthrough of the prototype, clearly showing the key use case and user journey.
+Consent & Usage:
+Any prototype or material submitted as part of the competition must not be published, showcased, or shared on any public platform by participants without prior approval from Swiggy. Any such publication or showcase will be subject to applicable internal reviews and approvals from Swiggy.  kya bana sakta hai ak best project real life do
+Worked for 13s
+Mere according, Swiggy Food for Thought 2.0 ke liye sabse strong project ek real campus problem solve karne wala AI-powered web application hona chahiye, sirf ek normal food ordering website nahi.
+
+Tumhari team mein 3 members hain aur prototype Web Application hai. Isliye main aisa idea recommend karunga jo:
+- College students ki daily-life problem solve kare.
+- Swiggy Food aur Dineout dono se naturally connect ho.
+- Real campus survey se validate ho sake.
+- AI aur Swiggy MCP ka meaningful use kare.
+- Business impact aur revenue model clearly demonstrate kar sake.
+- 22 December tak working prototype ban sake.
+My top recommendation: CampusBite AI
+Recommended project
+ AI + Swiggy ecosystem
+
+12
+CampusBite – AI-Powered Group Food Ordering for College Campuses
+Tagline: Eat Together. Save Together. Order Smarter.
+
+A campus-focused group ordering platform that helps students combine individual food orders into one smart group order, split payments, unlock group discounts and coordinate delivery to a common campus location.
+1. Real-life problem kya hai?
+College students ke daily food habits mein kuch common problems hain:
+1. Friends ko saath food order karna hota hai, lekin sabka budget aur food preference alag hota hai.
+2. Individual orders karne se multiple delivery fees lag sakti hain.
+3. Students minimum order value ya restaurant offers unlock nahi kar paate.
+4. Hostel students ko delivery location aur timing coordinate karne mein problem hoti hai.
+5. Group mein order collect karna aur payment settle karna inconvenient hota hai.
+Important: Ye abhi problem hypotheses hain, confirmed campus research findings nahi. Tumhe apne campus par survey aur interviews se inhe validate karna hoga.
+2. Proposed solution
+dribbble.com
+CampusBite ek shared food ordering experience hoga.
+
+Example:
+- Piyush ko ₹100 ka burger chahiye.
+- Friend 1 ko ₹120 ka pizza chahiye.
+- Friend 2 ko ₹80 ka sandwich chahiye.
+- Friend 3 ko ₹100 ki biryani chahiye.
+Sab apna item shared cart mein add karenge. AI group budget, preferences aur available restaurant offers ke according suggestions dega.
+
+Total order = ₹400
+
+Sabko apna individual amount dikhega. Ek common delivery location select hogi. Available Swiggy offers aur delivery options ke through group ko better value mil sakti hai.
+
+Discount ya delivery savings ko guaranteed mat dikhana; prototype mein actual MCP/API response ke basis par hi show karna.
+3. Is project mein AI kya karega?
+AI sirf chatbot nahi hoga. Iska kaam real decisions lena aur students ko useful recommendations dena hoga.
+AI Group Food Assistant
+Group preference analysis
+Friends ke budget, food preferences aur dietary requirements ko understand karega.
+Smart budget optimizer
+₹100, ₹150 ya ₹200 per person ke budget mein suitable food options suggest karega.
+Offer and coupon discovery
+Available coupons aur offers check karke suitable option recommend karega.
+Smart order coordination
+Group order deadline, delivery timing aur common drop point manage karega.
+4. Swiggy MCP integration – project ka strongest technical point
+Swiggy ke official Builders Club documentation ke according, MCP ecosystem mein Food, Instamart, Dineout aur Scenes ke 62 tools available hain. Swiggy Builders Club+1
+
+
+CampusBite ke liye primary integration Food MCP hoga.
+MCP capability	CampusBite mein use
+search_restaurants	Nearby restaurants discover
+search_menu	Food items aur prices search
+get_restaurant_menu	Restaurant menu browse
+fetch_food_coupons	Available offers check
+update_food_cart	Shared order cart manage
+get_food_cart	Cart aur bill details
+place_food_order	Confirmed order place
+track_food_order	Delivery tracking
+Swiggy Builders Club+2
+Official documentation: Swiggy Builders Club – MCP Documentation.
+
+Important technical point: CampusBite ka group coordination, member-wise bill split aur contribution tracking tumhari application implement karegi. Swiggy MCP actual restaurant discovery, menu, cart, ordering aur tracking ke liye use hoga. MCP mein automatic multi-user payment splitting assume nahi karna.
+
+Production MCP access invite-based ho sakta hai. Isliye prototype mein real MCP calls ke saath simulated responses ka fallback bhi rakhna. Swiggy Builders Club+1
+
+5. Complete user journey
+1. Create a campus group
+   
+   Student creates a group: Hostel Block A – Dinner.
+   
+   
+   
+   
+   
+   
+   
+   
+   dribbble.com
+2. Invite friends
+   
+   Share invite link or group code with 3–10 friends.
+3. Set individual preferences
+   
+   Each member selects food, budget and dietary preferences.
+   
+   
+   
+   
+   
+   
+   
+   
+   campusdine.com
+4. AI suggests best group order
+   
+   It compares available restaurants, menu prices, group preferences and coupons.
+5. Shared cart and bill splitting
+   
+   Each member sees their selected items and individual payable amount.
+   
+   
+   
+   
+   
+   
+   
+   
+   medium.com
+6. Checkout and track
+   
+   One authorized member confirms the Swiggy order. Everyone can view the simulated or live order status.
+6. Business impact: Swiggy ko kya benefit milega?
+Business metric	Expected benefit
+Orders per group	Higher group-order frequency
+Average Order Value	Larger combined baskets
+Customer acquisition	Student referrals
+Retention	Repeat campus ordering
+Restaurant sales	More consolidated demand
+Delivery efficiency	Potentially fewer fragmented deliveries
+Ye expected business outcomes hain, measured results nahi. Submission mein actual survey aur pilot data se assumptions validate karna.
+7. Campus research – sabse important part (70% marks)
+Sirf idea present mat karna. Judges ko proof dikhana hai ki students ko actually ye problem hoti hai.
+
+Mera suggestion hai ki apne college ke Gandhi Engineering College, Bhubaneswar mein research karo.
+Target: 100 student responses
+Suggested survey questions
+Google Forms mein ye questions add karo:
+1. How often do you order food online?
+2. Do you order food with your friends or hostel roommates?
+3. What is your average food ordering budget?
+4. What is your biggest problem while ordering food?
+5. Do you avoid ordering because of delivery charges?
+6. Do you find it difficult to coordinate group food orders?
+7. Would you use a shared food ordering platform?
+8. Would you prefer individual payments for a common group order?
+9. Would group discounts encourage you to order more frequently?
+10. Which feature would be most useful: smart budget suggestions, shared cart, bill splitting or group offers?
+Also interview at least 10 students personally.
+
+Research output: Survey responses, 3–5 important charts, interview observations and actual student quotes (with permission).
+
+Don't fabricate survey numbers or quotes. Actual results will make your business case credible.
+8. Five-slide business case presentation
+Your submission allows a maximum of 5 slides. I recommend this exact structure:
+Slide 1 – Campus Insight
+Research
+mealpe.app
+- Campus food ordering behaviour
+- Survey results and interviews
+- Unmet student needs
+- Key problem statement
+  
+  Slide 2 – Proposed Solution
+  Product
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  behance.net
+- CampusBite AI introduction
+- Unique features
+- Why Swiggy should build it
+- Competitive differentiation
+  
+  Slide 3 – User Journey
+  Experience
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  medium.com
+- Create group
+- Invite friends
+- AI food recommendations
+- Shared cart and bill splitting
+- Swiggy MCP checkout
+  
+  Slide 4 – Business Impact
+  Business
+- Order frequency
+- Average order value
+- Student retention
+- Restaurant demand
+- Revenue opportunities
+  
+  Slide 5 – Execution Plan
+  Scale
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  nulivo.com
+- Prototype architecture
+- MCP integration
+- Campus pilot
+- Estimated costs
+- KPIs and scalability
+9. Web application architecture
+For your team, I recommend this stack:
+CampusBite Technical Architecture
+Frontend – React + TypeScript
+
+Student Dashboard · Group Ordering · Shared Cart · Admin
+Backend – Node.js + Express.js
+
+Authentication · Group Management · Payments Ledger · APIs
+AI Service
+
+Gemini API · Budget Optimizer · Recommendations
+Database
+
+MongoDB · Users · Groups · Orders · Contributions
+Swiggy MCP Integration
+
+Food discovery · Menu · Coupons · Cart · Order · Tracking
+Recommended technology
+Layer	Technology
+Frontend	React, TypeScript, Tailwind CSS
+Backend	Node.js, Express.js
+Database	MongoDB
+AI	Gemini API
+MCP	Swiggy Food MCP
+Authentication	JWT
+Real-time updates	Socket.IO
+Deployment	Vercel + Render
+10. Divide work between 3 team members
+Member	Responsibility
+Member 1	React frontend, dashboard, group UI
+Member 2	Node.js backend, MongoDB, authentication, shared cart
+Member 3	AI assistant, Swiggy MCP integration, research and business case
+All three should collaborate on testing and the final demo.
+11. Development timeline
+1. 7–9 December: Research and planning
+   
+   Student survey, interviews, problem validation and competitor analysis.
+2. 10–13 December: Core application
+   
+   Authentication, group creation, invite links, food discovery and shared cart.
+3. 14–17 December: AI + MCP
+   
+   AI recommendations, menu search, coupon discovery and Swiggy integration.
+4. 18–19 December: Testing
+   
+   Complete user journey, fallback simulation, mobile responsiveness and bug fixing.
+5. 20–21 December: Submission preparation
+   
+   Five-slide presentation, business calculations and prototype video recording.
+6. 22 December: Final submission
+   
+   Submit the presentation and prototype walkthrough.
+12. Three differentiators to make this project stand out
+I would add these features to distinguish CampusBite from a normal group food ordering application:
+
+1. Campus Food Circles
+
+Students can create recurring food groups for hostel dinner, lunch breaks and late-night cravings.
+
+2. Smart Group Budget Optimizer
+
+AI recommends suitable restaurant and menu combinations based on the combined budget and preferences.
+
+3. Campus Food Demand Insights
+
+An anonymized dashboard helps Swiggy understand popular cuisines, peak ordering periods, student budgets and unmet demand around a campus.
+
+This third feature is particularly interesting because it creates value for Swiggy's business teams, not just students.
+My final recommendation
+Final project choice
+CampusBite AI
+AI-Powered Campus Group Ordering & Food Affordability Platform
+dribbble.com
+Why I would choose it:
+- Real, testable student problem.
+- Strong connection to Swiggy Food.
+- Meaningful MCP integration.
+- Clear business value.
+- Easy to demonstrate through a web application.
+- Potential to scale from one campus to multiple colleges.
+One important thing: Don't build a clone of Swiggy. Build the missing layer between students, their friends and Swiggy's existing food ecosystem.
+Let's start building the actual competition project.
+I suggest we first finalize the scope and then build the complete application.
+Project setup
+Project name
+What should we build?
+Complete full-stack web application
+Competition-ready MVP first
+Frontend prototype with simulated backend
+Design preference
+Premium modern Swiggy-inspired
+Minimal SaaS dashboard
+Swiggy MCP integration
+Real MCP + simulated fallback (recommended)
+Simulated MCP for demo
+Start building CampusBite 
+For the campus group-ordering prototype, here's one AI app-building option.
+Ad
+Ad options
+Learn more
+
+Start building my competition project. Project: CampusBite AI. Scope: Complete. Design: Premium modern Swiggy-inspired. MCP integration: Real MCP + simulated fallback. Give me the implementation step by step with complete working code and file structure.
+Let's build CampusBite AI as a complete full-stack competition project, not just a static UI.
+
+We'll use React + TypeScript for the frontend, Node.js + Express for the backend, MongoDB for persistence, Gemini for AI recommendations, and Swiggy Food MCP for restaurant discovery and food ordering.
+
+The application will support two modes:
+- Live mode: Connect to Swiggy MCP when valid access and credentials are available.
+- Demo mode: Use realistic sample restaurants, menus, coupons and simulated order tracking when live access is unavailable.
+This ensures the prototype remains demonstrable even if Swiggy MCP credentials are not issued before the competition deadline.
+1. Final application features
+Module	Functionality
+Authentication	Student registration and login
+Campus groups	Create groups, invite friends, join using codes
+Food discovery	Restaurants, menus and search
+AI assistant	Budget-based group food recommendations
+Shared cart	Multiple students add their own items
+Bill splitting	Individual item totals and contribution tracking
+Offers	Available coupons and savings
+Checkout	Order confirmation and payment simulation
+Tracking	Order status and delivery progress
+Admin analytics	Orders, popular food, budgets and campus trends
+MCP integration	Live Swiggy Food tools with demo fallback
+2. Project architecture
+#chatgpt-mermaid-_r_1r8_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(237, 237, 237);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_1r8_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1r8_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1r8_ .error-icon{fill:rgb(48, 48, 48);}#chatgpt-mermaid-_r_1r8_ .error-text{fill:rgb(237, 237, 237);stroke:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_1r8_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_1r8_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_1r8_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_1r8_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_1r8_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1r8_ .marker.cross{stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1r8_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_1r8_ p{margin:0;}#chatgpt-mermaid-_r_1r8_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ .cluster-label text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ .cluster-label span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_1r8_ .label text,#chatgpt-mermaid-_r_1r8_ span{fill:rgb(237, 237, 237);color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ .node rect,#chatgpt-mermaid-_r_1r8_ .node circle,#chatgpt-mermaid-_r_1r8_ .node ellipse,#chatgpt-mermaid-_r_1r8_ .node polygon,#chatgpt-mermaid-_r_1r8_ .node path{fill:rgb(9, 23, 44);stroke:rgb(31, 78, 148);stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .rough-node .label text,#chatgpt-mermaid-_r_1r8_ .node .label text,#chatgpt-mermaid-_r_1r8_ .image-shape .label,#chatgpt-mermaid-_r_1r8_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_1r8_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .rough-node .label,#chatgpt-mermaid-_r_1r8_ .node .label,#chatgpt-mermaid-_r_1r8_ .image-shape .label,#chatgpt-mermaid-_r_1r8_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_1r8_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_1r8_ .root .anchor path{fill:rgb(175, 175, 175)!important;stroke-width:0;stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1r8_ .arrowheadPath{fill:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1r8_ .edgePath .path{stroke:rgb(175, 175, 175);stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .flowchart-link{stroke:rgb(175, 175, 175);fill:none;}#chatgpt-mermaid-_r_1r8_ .edgeLabel{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_1r8_ .edgeLabel p{background-color:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1r8_ .edgeLabel rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1r8_ .labelBkg{background-color:rgba(0, 0, 0, 0.5);}#chatgpt-mermaid-_r_1r8_ .cluster rect{fill:rgb(48, 48, 48);stroke:rgba(255, 255, 255, 0.15);stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .cluster text{fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ .cluster span{color:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(48, 48, 48);border:1px solid rgba(255, 255, 255, 0.15);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_1r8_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(237, 237, 237);}#chatgpt-mermaid-_r_1r8_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_1r8_ .icon-shape,#chatgpt-mermaid-_r_1r8_ .image-shape{background-color:rgb(0, 0, 0);text-align:center;}#chatgpt-mermaid-_r_1r8_ .icon-shape p,#chatgpt-mermaid-_r_1r8_ .image-shape p{background-color:rgb(0, 0, 0);padding:2px;}#chatgpt-mermaid-_r_1r8_ .icon-shape .label rect,#chatgpt-mermaid-_r_1r8_ .image-shape .label rect{opacity:0.5;background-color:rgb(0, 0, 0);fill:rgb(0, 0, 0);}#chatgpt-mermaid-_r_1r8_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_1r8_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_1r8_ .node .neo-node{stroke:rgb(31, 78, 148);}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_1r8_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_1r8_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_1r8_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node .neo-line path{stroke:rgb(31, 78, 148);filter:none;}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_1r8_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_1r8_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1r8_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_1r8_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1r8_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_1r8_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(153, 206, 255);}#chatgpt-mermaid-_r_1r8_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_1r8_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_1r8_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .node rect,#chatgpt-mermaid-_r_1r8_ .node circle,#chatgpt-mermaid-_r_1r8_ .node ellipse,#chatgpt-mermaid-_r_1r8_ .node polygon,#chatgpt-mermaid-_r_1r8_ .node path{fill:rgb(0, 40, 77);stroke:rgba(255, 255, 255, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_1r8_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_1r8_ .mermaid-decision .label-container{fill:rgb(0, 14, 26);stroke:rgb(26, 62, 95);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_1r8_ .edgePaths .flowchart-link{stroke:rgb(175, 175, 175);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_1r8_ .marker{fill:rgb(175, 175, 175);stroke:rgb(175, 175, 175);}#chatgpt-mermaid-_r_1r8_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}React + TypeScript FrontendExpress API ServerMongoDB DatabaseAI Recommendation ServiceGemini APISwiggy MCP AdapterLive Swiggy MCPDemo Data ProviderSocket.IO
+3. Create the project
+We'll organize the code into two independent applications inside one repository.
+campusbite-ai/
+│
+├── client/                    # React frontend
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── context/
+│   │   ├── services/
+│   │   ├── types/
+│   │   ├── App.tsx
+│   │   └── main.tsx
+│   ├── package.json
+│   └── vite.config.ts
+│
+├── server/                    # Express backend
+│   ├── src/
+│   │   ├── config/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── services/
+│   │   │   ├── ai/
+│   │   │   └── swiggy/
+│   │   ├── middleware/
+│   │   ├── data/
+│   │   └── index.ts
+│   └── package.json
+│
+├── .env.example
+├── .gitignore
+└── README.md
+Important Swiggy integration decision
+Swiggy's official MCP uses Streamable HTTP and OAuth 2.1 with PKCE. It does not provide a permanent API key that you can simply put into the frontend. We'll keep authentication and access tokens on the backend, and discover available tools dynamically instead of assuming every account has the same tool list. Swiggy Builders Club+2
+
+
+Official references:
+- Swiggy MCP documentation
+- OAuth authentication
+- MCP SDK integration
+4. Download the complete source code
+campusbite-ai.zip
+
+Full-stack project · 21 source/configuration files · React + Node.js
+Source archive created
+Download CampusBite AI source code⁠
+The project includes:
+- Premium orange-and-charcoal dashboard.
+- Registration and login.
+- Restaurant discovery.
+- Group creation and invitation codes.
+- Shared cart and member-wise billing.
+- AI budget planner.
+- Demo checkout and order history.
+- Campus insights and MCP connection status.
+- Live Swiggy restaurant-search integration when credentials are configured.
+5. Run the application on your computer
+Step 1 – Extract the ZIP
+
+Extract campusbite-ai.zip into your preferred development folder.
+
+Step 2 – Open the project in VS Code
+
+Open the campusbite-ai folder.
+
+Step 3 – Start the backend
+
+Open the terminal:
+cd campusbite-ai/server
+npm install
+Create your environment file:
+copy .env.example .env
+Then start:
+npm run dev
+Backend address:
+
+http://localhost:4000
+
+Step 4 – Start the frontend
+
+Open another terminal:
+cd campusbite-ai/client
+npm install
+npm run dev
+Open:
+CampusBite AI – Local ApplicationStep 5 – Test the application
+
+Register a demo student account and try:
+1. Create a food circle.
+2. Copy its invitation code.
+3. Add items from different menu categories.
+4. Check member-wise bills.
+5. Generate AI food recommendations.
+6. Confirm a simulated order.
+7. Check campus insights.
+6. Configure AI and Swiggy MCP
+Gemini AI
+Get your API key from Google AI Studio.
+
+Add it to server/.env:
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-2.5-flash
+Without a key, the application automatically uses its rule-based recommendation engine.
+Swiggy MCP
+Start here: Swiggy Builders Club.
+
+The project already has:
+- MCP client connection.
+- Dynamic tool discovery.
+- Live restaurant search integration.
+- Demo fallback when authentication fails.
+For live access, complete the approved OAuth 2.1 flow and configure the resulting access token in server/.env:
+SWIGGY_MCP_ACCESS_TOKEN=your_access_token
+SWIGGY_MCP_URL=https://mcp.swiggy.com/food
+Swiggy's production access is reviewed and invite-based. The official documentation also describes building locally before requesting production access. Swiggy Builders Club+1
+
+7. Important development work remaining
+I want to be transparent about the current source code:
+Component	Current implementation
+Frontend	Functional React application
+Backend	Express REST APIs
+Group management	Working in-memory demo
+Shared cart	Working in-memory demo
+AI	Gemini integration + fallback
+Swiggy MCP	Live restaurant search + dynamic tool calling
+Checkout	Simulated, not a real Swiggy order
+Database	MongoDB connection configured; persistence models still need implementation
+Payments	Simulated; no real payment gateway
+Before final submission, we should add persistent MongoDB models, proper per-user OAuth token handling, and complete the live menu/cart/order flow. Real orders must require explicit confirmation.
+8. Our next development milestone
+I recommend building in this order:
+1. Get the application running locally.
+2. Test registration, groups and shared cart.
+3. Complete MongoDB persistence.
+4. Connect live Swiggy restaurant and menu discovery.
+5. Integrate coupon, cart and order tracking workflows.
+6. Complete the AI group budget optimizer.
+7. Prepare the five-slide business case and demo video.
+One important competition strategy: Make the shared group ordering experience the central feature. AI and MCP should strengthen that experience, not distract from the real student problem.
+
+Start by running the project locally. If you get any terminal error, send me its screenshot or output and I'll help fix the actual code before we move to the next milestone.
