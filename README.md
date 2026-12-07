@@ -53,8 +53,8 @@ CampusBite AI is a full-stack campus group food-ordering, proportional bill-spli
 
 ## Tech Stack
 
-- **Frontend:** React 19, TypeScript, Tailwind CSS v4 (`@tailwindcss/vite`), Lucide Icons, `socket.io-client`
-- **Backend:** Node.js, Express 4, `socket.io`, `tsx`, `dotenv`
+- **Frontend:** React 19 (JSX), JavaScript (ESM), Tailwind CSS v4 (`@tailwindcss/vite`), Lucide Icons, `socket.io-client`
+- **Backend:** Node.js (ESM), Express 4, `socket.io`, `dotenv`
 - **AI SDK:** `@google/genai` (server-side only)
 - **Persistence & Auth:** Persistent JSON data store (`data/campusbite-db.json` with `MONGODB_URI` hook in `.env.example`), salted `crypto.scryptSync` password hashing, HMAC-signed Bearer tokens with refresh & password-reset flows.
 
@@ -68,37 +68,35 @@ CampusBite AI is a full-stack campus group food-ordering, proportional bill-spli
 ├── index.html                   # SPA entry HTML & metadata
 ├── metadata.json                # Applet metadata & Gemini server capability
 ├── package.json                 # Dependencies and npm scripts
-├── server.ts                    # Express API + Socket.IO server + Vite dev middleware (port 3000)
-├── tsconfig.json                # TypeScript configuration
-├── vite.config.ts               # Vite + Tailwind v4 + unbundled asset copy plugin
+├── server.js                    # Express API + Socket.IO server + Vite dev middleware (port 3000)
+├── tsconfig.json                # JS/JSX workspace compiler config
+├── vite.config.js               # Vite + Tailwind v4 + unbundled asset copy plugin
 ├── data/
 │   └── campusbite-db.json       # Auto-seeded persistent runtime store
 ├── api/
-│   └── [...route].ts            # Vercel Serverless Function entrypoint for /api/*
+│   └── index.js                 # Vercel Serverless Function entrypoint for /api/*
 ├── server/
-│   ├── aiPlanner.ts             # Gemini AI group optimizer & local rule-based matcher
-│   ├── app.ts                   # Shared Express API factory (Node + Vercel Serverless)
-│   ├── data.ts                  # Seed dataset (10 kitchens, 52 dishes, coupons, campus circles)
-│   ├── store.ts                 # Persistence, RBAC, password reset, bill math, order lifecycle
-│   └── swiggyMcp.ts             # Swiggy MCP Streamable HTTP adapter + demo fallback
+│   ├── aiPlanner.js             # Gemini AI group optimizer & local rule-based matcher
+│   ├── app.js                   # Shared Express API factory (Node + Vercel Serverless)
+│   ├── data.js                  # Seed dataset (10 kitchens, 52 dishes, coupons, campus circles)
+│   ├── store.js                 # Persistence, RBAC, password reset, bill math, order lifecycle
+│   └── swiggyMcp.js             # Swiggy MCP Streamable HTTP adapter + demo fallback
 ├── vercel.json                  # Vercel build, outputDirectory, and SPA rewrite config
 └── src/
-    ├── App.tsx                  # Workspace shell, Socket.IO listener, notifications, tab routing
+    ├── App.jsx                  # Workspace shell, Socket.IO listener, notifications, tab routing
     ├── index.css                # Tailwind v4 global stylesheet
-    ├── main.tsx                 # React root mount
+    ├── main.jsx                 # React root mount
     ├── assets/images/           # Local generated campus food photography assets
     ├── components/
-    │   ├── AiPlannerView.tsx    # AI budget optimizer UI & conflict/alternative breakdown
-    │   ├── AuthModal.tsx        # Register, login, password reset, refresh & demo role switcher
-    │   ├── CirclesView.tsx      # Circle creation, invite codes, member caps, lock & nudge controls
-    │   ├── InsightsView.tsx     # Campus demand analytics & Swiggy MCP tool inspector
-    │   ├── PartnerAdminView.tsx # Restaurant partner & campus admin portal
-    │   ├── RestaurantsView.tsx  # Dietary/allergen/spice discovery + sticky mini-basket
-    │   └── SharedCartView.tsx   # Proportional split ledger, realistic checkout & 5-stage tracker
-    ├── services/
-    │   └── api.ts               # Typed frontend API client
-    └── shared/
-        └── types.ts             # Shared TypeScript interfaces for client & server
+    │   ├── AiPlannerView.jsx    # AI budget optimizer UI & conflict/alternative breakdown
+    │   ├── AuthModal.jsx        # Register, login, password reset, refresh & demo role switcher
+    │   ├── CirclesView.jsx      # Circle creation, invite codes, member caps, lock & nudge controls
+    │   ├── InsightsView.jsx     # Campus demand analytics & Swiggy MCP tool inspector
+    │   ├── PartnerAdminView.jsx # Restaurant partner & campus admin portal
+    │   ├── RestaurantsView.jsx  # Dietary/allergen/spice discovery + sticky mini-basket
+    │   └── SharedCartView.jsx   # Proportional split ledger, realistic checkout & 5-stage tracker
+    └── services/
+        └── api.js               # Frontend API client
 ```
 
 ---
@@ -138,7 +136,7 @@ npm run start
 ```
 
 ### 5. Deploying on Vercel
-- `vercel.json` builds the frontend (`dist/`) and routes all `/api/*` endpoints through `api/[...route].ts`.
+- `vercel.json` builds the frontend (`dist/`) and rewrites all `/api/*` endpoints to `api/index.js`.
 - When running on Vercel Serverless, `/api/health` reports `realtime: "polling"`, so the client automatically switches from Socket.IO WebSockets to zero-error background sync polling.
 - Add `GEMINI_API_KEY` (for live Gemini AI plans) and `SESSION_SECRET` (16+ chars) in **Vercel Project Settings -> Environment Variables**.
 
