@@ -6,6 +6,8 @@ CampusBite AI is a full-stack campus group food-ordering, proportional bill-spli
 
 > **Prototype & Simulation Notice:** Live financial transactions (UPI/Card/COD) and real Swiggy order placement are safely simulated in prototype mode until live merchant payment keys and Swiggy Builders Club OAuth credentials are configured.
 
+Live Link:- https://smart-group-food-ordering-for-every-three.vercel.app/
+
 ---
 
 ## Key Features
