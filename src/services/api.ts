@@ -38,6 +38,13 @@ async function apiRequest<T>(
 }
 
 export const api = {
+  getHealth: () =>
+    apiRequest<{
+      status: string;
+      service: string;
+      realtime?: 'socketio' | 'polling';
+    }>('/api/health'),
+
   demoLogin: (role: UserRole = 'student') =>
     apiRequest<{ user: StudentUser; token: string }>('/api/auth/demo', {
       method: 'POST',

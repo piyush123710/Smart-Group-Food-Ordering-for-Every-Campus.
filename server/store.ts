@@ -1,5 +1,6 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import type {
   AppNotification,
@@ -62,13 +63,27 @@ interface DatabaseSchema {
 }
 
 const CURRENT_SEED_VERSION = 3;
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const IS_SERVERLESS = Boolean(
+  process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME
+);
+const DATA_DIR = IS_SERVERLESS
+  ? path.join(os.tmpdir(), 'campusbite-data')
+  : path.resolve(process.cwd(), 'data');
 const DB_FILE = path.join(DATA_DIR, 'campusbite-db.json');
 
 const SESSION_KEY =
   process.env.SESSION_SECRET && process.env.SESSION_SECRET.length >= 16
     ? process.env.SESSION_SECRET
-    : crypto.randomBytes(32).toString('hex');
+    : IS_SERVERLESS
+      ? crypto
+          .createHash('sha256')
+          .update(
+            `${process.env.VERCEL_PROJECT_ID || 'campusbite'}:${
+              process.env.VERCEL_GIT_REPO_SLUG || 'vercel'
+            }:${process.env.GEMINI_API_KEY ? 'ai' : 'demo'}`
+          )
+          .digest('hex')
+      : crypto.randomBytes(32).toString('hex');
 
 const passwordResetTokens = new Map<string, ResetTokenRecord>();
 
@@ -762,10 +777,14 @@ class CampusStore {
   }
 
   private persist(data: DatabaseSchema = this.db): void {
-    if (!fs.existsSync(DATA_DIR)) {
-      fs.mkdirSync(DATA_DIR, { recursive: true });
+    try {
+      if (!fs.existsSync(DATA_DIR)) {
+        fs.mkdirSync(DATA_DIR, { recursive: true });
+      }
+      fs.writeFileSync(DB_FILE, JSON.stringify(data, null, 2), 'utf8');
+    } catch (err) {
+      console.warn('Database persistence skipped (non-writable fs):', err);
     }
-    fs.writeFileSync(DB_FILE, JSON.stringify(data, null, 2), 'utf8');
   }
 
   private sanitizeUser(user: StoredUser): StudentUser {

@@ -31,6 +31,9 @@ export default function App() {
   const [notifications, setNotifications] = useState<AppNotification[]>([]);
   const [notificationsOpen, setNotificationsOpen] = useState(false);
   const [mcpStatus, setMcpStatus] = useState<SwiggyMcpStatus | null>(null);
+  const [realtimeMode, setRealtimeMode] = useState<'socketio' | 'polling' | null>(
+    null
+  );
   const [socketConnected, setSocketConnected] = useState(false);
   const [restaurantsVersion, setRestaurantsVersion] = useState(0);
 
@@ -50,8 +53,13 @@ export default function App() {
     let mounted = true;
     async function bootstrap() {
       try {
-        const [demoAuth, circlesRes, ordersRes, mcpRes, ntfRes] =
+        const [healthRes, demoAuth, circlesRes, ordersRes, mcpRes, ntfRes] =
           await Promise.all([
+            api.getHealth().catch(() => ({
+              status: 'ok',
+              service: 'campusbite-ai',
+              realtime: 'polling' as const,
+            })),
             api.demoLogin('student'),
             api.getCircles(),
             api.getOrders(),
@@ -59,6 +67,7 @@ export default function App() {
             api.getNotifications(),
           ]);
         if (!mounted) return;
+        setRealtimeMode(healthRes.realtime === 'socketio' ? 'socketio' : 'polling');
         setCurrentUser(demoAuth.user);
         setAuthToken(demoAuth.token);
         setCircles(circlesRes.circles);
@@ -84,8 +93,28 @@ export default function App() {
     };
   }, []);
 
-  // Same-origin Socket.IO real-time synchronization
+  // Live sync: Socket.IO on stateful Node host, clean background polling on Vercel Serverless
   useEffect(() => {
+    if (!realtimeMode) return;
+
+    if (realtimeMode === 'polling') {
+      const interval = setInterval(async () => {
+        try {
+          const [circlesRes, ordersRes, ntfRes] = await Promise.all([
+            api.getCircles(),
+            api.getOrders(),
+            api.getNotifications(),
+          ]);
+          setCircles(circlesRes.circles);
+          setOrders(ordersRes.orders);
+          setNotifications(ntfRes.notifications);
+        } catch {
+          // Non-blocking background refresh
+        }
+      }, 15000);
+      return () => clearInterval(interval);
+    }
+
     const socket = io({
       transports: ['websocket', 'polling'],
     });
@@ -131,7 +160,7 @@ export default function App() {
     return () => {
       socket.disconnect();
     };
-  }, [activeCircleId]);
+  }, [activeCircleId, realtimeMode]);
 
   const activeCircle =
     circles.find((c) => c.id === activeCircleId) || circles[0] || null;
@@ -287,7 +316,12 @@ export default function App() {
             <strong className="uppercase text-[#141416]">
               {currentUser?.role || 'guest'}
             </strong>{' '}
-            · Live Sync: {socketConnected ? 'Socket.IO Connected' : 'Connecting'}
+            · Live Sync:{' '}
+            {socketConnected
+              ? 'Socket.IO Connected'
+              : realtimeMode === 'polling'
+                ? 'Serverless Auto-Sync'
+                : 'Connecting'}
           </p>
 
           <div className="relative">
@@ -373,7 +407,7 @@ export default function App() {
                 currentUser={currentUser}
                 authToken={authToken}
                 mcpStatus={mcpStatus}
-                socketConnected={socketConnected}
+                socketConnected={socketConnected || realtimeMode === 'polling'}
                 onSelectCircle={(id) => setActiveCircleId(id)}
                 onCircleUpdated={handleCircleUpdated}
                 onCircleCreated={handleCircleCreated}

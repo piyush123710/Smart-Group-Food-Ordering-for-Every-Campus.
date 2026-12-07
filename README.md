@@ -73,11 +73,15 @@ CampusBite AI is a full-stack campus group food-ordering, proportional bill-spli
 ├── vite.config.ts               # Vite + Tailwind v4 + unbundled asset copy plugin
 ├── data/
 │   └── campusbite-db.json       # Auto-seeded persistent runtime store
+├── api/
+│   └── [...route].ts            # Vercel Serverless Function entrypoint for /api/*
 ├── server/
 │   ├── aiPlanner.ts             # Gemini AI group optimizer & local rule-based matcher
+│   ├── app.ts                   # Shared Express API factory (Node + Vercel Serverless)
 │   ├── data.ts                  # Seed dataset (10 kitchens, 52 dishes, coupons, campus circles)
 │   ├── store.ts                 # Persistence, RBAC, password reset, bill math, order lifecycle
 │   └── swiggyMcp.ts             # Swiggy MCP Streamable HTTP adapter + demo fallback
+├── vercel.json                  # Vercel build, outputDirectory, and SPA rewrite config
 └── src/
     ├── App.tsx                  # Workspace shell, Socket.IO listener, notifications, tab routing
     ├── index.css                # Tailwind v4 global stylesheet
@@ -132,6 +136,11 @@ npm run lint
 npm run build
 npm run start
 ```
+
+### 5. Deploying on Vercel
+- `vercel.json` builds the frontend (`dist/`) and routes all `/api/*` endpoints through `api/[...route].ts`.
+- When running on Vercel Serverless, `/api/health` reports `realtime: "polling"`, so the client automatically switches from Socket.IO WebSockets to zero-error background sync polling.
+- Add `GEMINI_API_KEY` (for live Gemini AI plans) and `SESSION_SECRET` (16+ chars) in **Vercel Project Settings -> Environment Variables**.
 
 ---
 
